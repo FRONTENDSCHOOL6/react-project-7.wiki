@@ -1,4 +1,4 @@
-## :tada: Template
+## Template 🤙
 
 ```
 <type>: <subject>  // => 제목
@@ -14,7 +14,7 @@
 * `body` : 긴 설명시 작성한다. 어떻게 했는지가 아닌, 무엇을 왜 했는지 작성한다.  <br>
 * `footer` : issue tracker ID를 명시하고 싶은 경우 작성한다. (권장) 
 
-## :tada: 예시
+## 예시 🤙
 
 ```
 Markup:  EUID App UI board 메인 페이지 마크업 구조 변경
@@ -25,20 +25,15 @@ fixes: 추후 요구 사항반영 및 자바스크립트 적용으로 구조 변
 ```
 
 ```
-Feat: EUID App UI main 메인(홈) 페이지 JS 초안
+Feat: Taing 메인(홈)페이지 초안
     
-메인(홈) 페이지의 Carousel 부분에 Swiper.js를 활용하여, 슬라이드 기능을 만들었습니다.
-
-이전, 다음 버튼 클릭시 해당 슬라이드를 넣고, 자동으로 흘러가는 autoplay, 그리고 pagination을 일부 커스텀하였습니다.
-
-추가적으로, 각 이듬 홈페이지의 일부분을 발췌하여 dataset을 만들었고, 이를 서버에서 렌더링하여 클라이언트에서 받아오게 했습니다. 마지막으로, 각 자세히 보기 버튼을 누를 시, 실제 이듬 홈페이지로 연결했습니다.
-    
-fixes: 추후 요구 사항반영 및 기능 추가로 구조 변경 가능성 있음
+메인(홈)페이지(Home.jsx)를 구현하였습니다.
+   
+fixes: 추후 컴포넌트 분리 및 리팩토링으로 구조 변경 가능성 있음
 Related to #7, #35
 ```
 
-
-## :tada: 작성 가이드
+## 작성 가이드 🤙
 - 커밋과 동시에 작성 금지
 ~~git commit -m "message~~" X <br>
 => `git commit` 후 `nvm` 에서 메시지 작성!
@@ -51,18 +46,18 @@ Related to #7, #35
   5. `git stash pop` 
   6. `git merge develop`
 
-## :tada: Subject 
+## Subject 🤙
 
 제목은 최대 50글자까지 아래에 작성 <br>
  ex) _Feat: Add Key mapping_
 
 
 
-## :tada: body 
+## Body 🤙
 
 본문은 아래에 작성  
 
-## :tada: footer  
+## Footer 🤙
 
 꼬릿말은 아래에 작성 <br>
 ex) _Github issue #23_
