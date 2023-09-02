@@ -62,7 +62,7 @@ Related to #7, #35
 꼬릿말은 아래에 작성 <br>
 ex) _Github issue #23_
 
-## :books: --- COMMIT END ---  
+## --- COMMIT END ---  :books: 
 | 타입        | 설명                                         | 예시                    |
 |------------|---------------------------------------------|------------------------|
 | feat       | 새로운 기능 추가                             | Feat: Add Key mapping  |
@@ -80,11 +80,11 @@ ex) _Github issue #23_
 | remove     | 파일 삭제                                    | Remove: Delete obsolete file  |
 | sync     | 팀원들과 동기화                                    | Sync: Pull and Merge  |
 
-:cocktail: **꼬리말 (Optional)**:
+**꼬리말 (Optional)** :cocktail::
 * Fixes: 아직 해결되지 않은 이슈 수정 중일 때 사용
 * Resolves: 이슈 해결 시 사용
 * Ref: 참고할 이슈가 있을 때 사용
 * Related to: 해당 커밋과 관련된 이슈번호 (아직 해결되지 않은 경우)
 
-:cocktail: **예시**:
+**예시** :cocktail::
 `Fixes: #47 Related to: #32, #21`
