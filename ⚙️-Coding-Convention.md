@@ -40,14 +40,10 @@
 - 유틸 함수는 반환하는 값을 기준으로 함수명을 작성
 ```
 // boolean 값을 반환하는 경우 : <has> prefix 사용
-const hasEmail = () => {
-	return isLogin ? true : false // isLogin 같이 boolean 값은 <is> prefix 사용
-}
+const hasEmail = () =>  isLogin ? true : false // isLogin 같이 boolean 값은 <is> prefix 사용
 
 // 데이터에서 추출한 값을 반환하는 경우 : <get> prefix를 사용
-const getProductById = (products, id) => {
-	return products.find(product => product.id === id)
-}
+const getProductById = (products, id) => products.find(product => product.id === id)
 
 // 데이터로 값을 설정하는 경우 : <set> prefix를 사용
 const setProductById = (products, id, newData) => {
