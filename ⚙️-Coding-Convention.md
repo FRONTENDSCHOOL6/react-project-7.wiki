@@ -4,7 +4,7 @@
 
 - `Button.jsx`, `Card.jsx`
 
-**Non-components** **파일은 카멜케이스로만 구성**
+**Non-components** **파일은 카멜케이스로 구성**
 
 - `debounce.js`,`throttle.js`
 
