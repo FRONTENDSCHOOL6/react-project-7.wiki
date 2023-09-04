@@ -1,7 +1,5 @@
-<aside>
 🥕 **네이밍 컨벤션**
 
-</aside>
 
 **폴더 네이밍은 소문자로만 구성되어야 한다**
 
@@ -19,19 +17,19 @@
 
 - `home/card.png`, `detaii/logo.svg`
 
-<aside>
+
 🥕 **클래스 네이밍 컨벤션**
 
-</aside>
+
 
 **module.css 파일 내에서 클래스명은 최대한 한 단어로 적되, 필요하다면 케밥케이스로 구성한다**
 
 - `kebab-case`
 
-<aside>
+
 🥕 **Javascript 네이밍 컨벤션**
 
-</aside>
+
 
 **함수 정의**
 
