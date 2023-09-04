@@ -15,4 +15,5 @@ ________________  .___ _______    ________
 ### 팀원 소개
 |김경아|노치현|양시연|이예나|
 |:---:|:---:|:---:|:---:|
-|추|후 |작|성|
+|![KakaoTalk_Image_2023-09-04-21-42-35](https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/17d2c78a-28c1-4838-809c-80e029569568)|![깜지티콘](https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/1a2ff567-f683-4133-86dc-8dc553679cbd) |![KakaoTalk_Image_2023-09-04-21-42-23](https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/47759e1a-556a-4a0b-a0e4-7efcadbbf909)|![KakaoTalk_Image_2023-09-04-21-42-19](https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/88832233-87b0-46ec-b5ba-ba7ddce6a3ad)|
+
