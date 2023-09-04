@@ -15,7 +15,7 @@
 
 **이미지 파일들은 해당 이미지를 사용하는 main 컴포넌트 `해당폴더명`에 구성(src/assets 내부)**
 
-- `home/card.png`, `detaii/logo.svg`
+- `home/card.png`, `detail/logo.svg`
 
 
 ##  🐣 **클래스 네이밍 컨벤션**
