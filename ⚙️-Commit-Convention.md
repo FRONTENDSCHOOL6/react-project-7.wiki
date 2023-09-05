@@ -16,6 +16,8 @@
 
 ## 예시 🤙
 
+![image](https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/f8902c29-e494-4992-b868-c44bab224ec5)
+
 ```
 Feat: Taing 메인(홈)페이지 초안
     
