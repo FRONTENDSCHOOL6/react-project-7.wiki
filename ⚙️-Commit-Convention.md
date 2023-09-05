@@ -80,3 +80,7 @@ ex) _Github issue #23_
 
 **예시** :cocktail::
 `Fixes: #47 Related to: #32, #21`
+
+**깃모지를 활용할 것**
+![image](https://github.com/FRONTENDSCHOOL6/react-project-7/assets/101504272/1fd14766-3355-4dbe-845a-a793e5a9cf91)
+
