@@ -72,7 +72,21 @@ function functionName() {
 
 **내보내기**
 - `export default`를 사용할 것
+```js
+//ex
+function headerContents() {
+  return (
+    <>
+      
+    </>
+  );
+}
 
+export default headerContents;
+
+
+
+```
 ## 🐣 **주석 컨벤션**
 
 - 복잡한 로직 또는 특정 코드가 하는 일에 대해 명확하지 않은 경우 주석을 활용.
