@@ -21,9 +21,9 @@
 ##  🐣 **클래스 네이밍 컨벤션**
 
 
-**module.css 파일 내에서 클래스명은 최대한 한 단어로 적되, 필요하다면 케밥케이스로 구성한다**
+**module.css 파일 내에서 클래스명은 최대한 한 단어로 적되, 필요하다면 카멜케이스(camelCase)로 구성한다**
 
--  `primary` / `kebab-case`
+-  `primary` / `amelCase`
 
 
 ## 🐣 **Javascript 네이밍 컨벤션**
