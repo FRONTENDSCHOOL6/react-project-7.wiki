@@ -33,7 +33,7 @@
 
 - 파일명 : `Home.module.css`
 
-```
+```css
 .title {
    @apply mx-5 my-3 bg-gray-200 flex;
    @apply text-lg font-semibold text-red-300;
