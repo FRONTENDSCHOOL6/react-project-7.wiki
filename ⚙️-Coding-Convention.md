@@ -28,7 +28,7 @@
 
 ## 🐣 **css 컨벤션**
 
-**module.css 파일을 "페이지명 + module.css"로 구성한다**
+**module.css 파일을 파스칼케이스로 "페이지명 + module.css"로 구성한다**
 **@apply로 tailwind 속성을 넣고, 첫번째줄은 레이아웃 관련, 두번째줄은 글씨 관련, 세번째줄은 hover나 after 등 이벤트나 가상요소, 혹은 반응형에 관련하여 작성한다.
 
 - 파일명 : `Home.module.css`
